@@ -1,0 +1,5 @@
+variant,device_type,verified_users,paid_users,payment_add_rate
+control,desktop,2042,1143,0.559745347698335
+variant,desktop,2115,1350,0.6382978723404256
+control,mobile,2086,1078,0.5167785234899329
+variant,mobile,2039,1302,0.6385483079941148

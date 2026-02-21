@@ -1,0 +1,7 @@
+variant,channel,verified_users,paid_users,payment_add_rate
+control,organic,1368,750,0.5482456140350878
+variant,organic,1427,916,0.641906096706377
+control,paid,1374,737,0.5363901018922853
+variant,paid,1348,845,0.6268545994065282
+control,referral,1386,734,0.5295815295815296
+variant,referral,1379,891,0.646120377084844
