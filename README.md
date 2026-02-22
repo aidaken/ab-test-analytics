@@ -16,7 +16,7 @@ Data note: the event logs are synthetic, but the analysis pipeline is the same a
 - Guardrail: payment failure rate worsened:  
   **0.0584 -> 0.0686** = **+1.02pp** (monitor + investigate)
 
-Therefore, we should ship behind a ramp (10% -> 50% -> 100%) while monitoring payment failures and debugging error categories.
+Decision: ship behind a ramp (10% -> 50% -> 100%) while monitoring payment failures and debugging error categories.
 
 ## How to run
 
@@ -27,23 +27,22 @@ pip install -r requirements.txt
 
 python run_pipeline.py
 python src/segment_breakdown.py
+````
 
-SQL (optional)
+## Outputs
 
-After running the pipeline, the SQLite DB exists at data/ab_events.db:
+`outputs/metrics_summary.csv` (headline metrics)
+`outputs/primary_metric_payment_add_rate.png` (chart)
+`outputs/step_counts_by_variant.csv` (step counts)
+`outputs/payment_add_by_device.csv` + `outputs/payment_add_by_device.png`
+`outputs/payment_add_by_channel.csv` + `outputs/payment_add_by_channel.png`
 
-sqlite3 -header data/ab_events.db < sql/01_srm_check.sql
-sqlite3 -header data/ab_events.db < sql/03_primary_metric.sql
-sqlite3 -header data/ab_events.db < sql/04_guardrails.sql
-sqlite3 -header data/ab_events.db < sql/05_segment_payment_add.sql
-Outputs
-outputs/metrics_summary.csv (headline metrics)
-outputs/primary_metric_payment_add_rate.png (chart)
-outputs/step_counts_by_variant.csv (step counts)
-outputs/payment_add_by_device.csv + outputs/payment_add_by_device.png
-outputs/payment_add_by_channel.csv + outputs/payment_add_by_channel.png
+## Docs
 
-Docs (read these if you're a recruiter)
-docs/EXEC_SUMMARY.md
-docs/DECISION.md
-docs/METRICS.md
+`docs/EXEC_SUMMARY.md`
+`docs/DECISION.md`
+`docs/METRICS.md`
+
+---
+
+Aidar Kenzhebaev

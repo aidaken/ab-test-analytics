@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "n_users": 20000,
+  "days": 14,
+  "experiment_id": "payment_friction_v1",
+  "rates": {
+    "landing_to_signup": 0.62,
+    "signup_to_verified": 0.6613,
+    "verified_to_payment_control": 0.560976,
+    "verified_to_payment_variant": 0.68,
+    "payment_to_first_order": 0.6087,
+    "payment_fail_control": 0.06,
+    "payment_fail_variant": 0.065,
+    "fraud_flag_control": 0.01,
+    "fraud_flag_variant": 0.011,
+    "chargeback_control": 0.003,
+    "chargeback_variant": 0.0032
+  }
+}
