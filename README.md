@@ -1,9 +1,9 @@
-# Project 2: A/B Test Analysis (Payment Friction)
+# A/B Test Analysis (Payment Friction)
 
 This project simulates an A/B test for a fintech onboarding fix: reducing payment friction.
 It generates synthetic event logs, stores them in SQLite, runs SQL + Python analysis, checks SRM, estimates lift + confidence, and makes a rollout decision.
 
-Data note: the event logs are synthetic, but the analysis pipeline is the same as real production logs.
+Data note: the event logs are synthetic, but the analysis pipeline is the same as real production logs
 
 ## TL;DR (results)
 
